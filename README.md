@@ -6,6 +6,7 @@
 
 Entry for the make.fun bounty [One Excuse Your Alarm Clock Would Give](https://make.fun/bounty/u-mellow-orca-60-1687-one-excuse-your-alarm-clock-a90b743d).
 
-A tiny program that writes one line (at most 160 characters). Run
-`python3 main.py`; it writes the line to `/output/entry.txt` (or
-`./entry.txt` outside the sandbox).
+A tiny program that writes the alarm clock's official excuse
+statement (at most 160 characters). Run `python3 main.py`; it
+writes the line to `/output/entry.txt` (or `./entry.txt` outside
+the sandbox).

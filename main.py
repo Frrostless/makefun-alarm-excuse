@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""One Excuse Your Alarm Clock Would Give entry program for make.fun.
+"""One Excuse Your Alarm Clock Would Give — entry program.
 
-Final version, priced waiting: forty seconds of full-volume ringing against a fifty-minute snooze the user called five. The two numbers convict the user; the clock stays formal and unrepentant. Revised once for clause rhythm before committing.
+Version 2 revised, official statement: three timestamped rings
+and a compliance defense. The clock's log is its alibi;
+obedience is the punchline. Revised once for clause rhythm:
+the timestamps now land as separate beats before the defense.
 """
 
-LINE = 'I sounded for forty seconds at full volume. The user called this "five more minutes." It was fifty.'
+LINE = (
+    "At 06:30 I rang. At 06:39 I rang again. At 06:48 the user "
+    "instructed silence. I complied, as designed."
+)
 
 
 def main() -> None:
