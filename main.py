@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """One Excuse Your Alarm Clock Would Give entry program for make.fun.
 
-Version 2, official statement: three timestamped rings and a compliance defense. The clock's log is its alibi; obedience is the punchline. Revised once for clause rhythm before committing.
+Version 3, consultation asymmetry: two set times argue with each other, and the clock notes it was never asked. Cluster diversity beside the final. Revised once for clause rhythm before committing.
 """
 
-LINE = 'At 06:30 I rang. At 06:39 I rang again. At 06:48 the user instructed silence. I complied, as designed.'
+LINE = 'The alarm was set for 7:00. The user was set for 7:40. Only one of us was consulted.'
 
 
 def main() -> None:
